@@ -117,5 +117,6 @@ interface StoreOptionsErrorHandling {
 ## Properties
 
 | `stopOnError: boolean` | Optional |
+|---|---|
 
 > By default, `useStore` will silently ignore errors to allow the program to continue its execution. If `stopOnError` is set to `true`, the function will stop if an error is thrown and will rethrow it.
