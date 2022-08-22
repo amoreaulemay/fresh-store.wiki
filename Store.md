@@ -12,6 +12,8 @@ class Store<T> implements Subject<T> {
     public detach(observer: Observer<T>): void;
     public notify(): void;
     public set(options: T | ((prevState: T) => T)): void;
+
+    static newPointer(): string;
 }
 ```
 
