@@ -93,7 +93,7 @@ get<T = any>(ptr: Pointer): Store<T> | undefined
 
 Returns a reference to the store at the address if it exists, otherwise `undefined`. A type can be passed in order to make the return value typed.
 
-#### Examples
+#### Example
 ```ts
 const ptr = useStore(0);
 console.log(Stores.get<number>(ptr).state); // Output: 0
@@ -110,3 +110,26 @@ console.log(Stores.get<number>(ptr).state); // Output: 0
 The `Store`, if it exists.
 
 ***
+
+### removeStore
+```ts
+removeStore(ptr: Pointer, options?: {verbose?: boolean;}): void
+```
+
+Removes a `Store` from the memory stack. If the `Pointer` points to unallocated memory, it will throw an error and output a message to the console if the `verbose` option is set to `true`.
+
+#### Parameters
+
+1. `ptr: Pointer`
+
+> The `Pointer` to the memory location of the `Store`.
+
+2.  `options?: {verbose?: boolean;}` *(Optional)*
+
+> If the removal fails, should the function output it to the console? **Defaults to `false`**
+
+#### Throws
+
+1. `NullPointerError`
+
+> If attempting to delete a `Store` at unallocated memory location. See [`NullPointerError`](https://github.com/amoreaulemay/fresh-store/wiki/Custom-Errors#nullpointererror).
