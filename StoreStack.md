@@ -83,3 +83,30 @@ Adds a `Store` to the specified `Pointer`. If a store already exists at the add
 1. `MemoryAllocationError`
 
 > If the address is already allocated and `override` isn't set to `true`. See [`MemoryAllocationError`](https://github.com/amoreaulemay/fresh-store/wiki/Custom-Errors#memoryallocationerror).
+
+***
+
+### get
+```ts
+get<T = any>(ptr: Pointer): Store<T> | undefined
+```
+
+Returns a reference to the store at the address if it exists, otherwise `undefined`. A type can be passed in order to make the return value typed.
+
+#### Examples
+```ts
+const ptr = useStore(0);
+console.log(Stores.get<number>(ptr).state); // Output: 0
+```
+
+#### Parameters
+
+1. `ptr: Pointer`
+
+> The `Pointer` to the `Store`.
+
+#### Returns
+
+The `Store`, if it exists.
+
+***
