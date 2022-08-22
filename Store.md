@@ -74,6 +74,8 @@ notify(): void
 
 Notifies all the observers of a change. Will triffer automatically when the state is changed through `Store.set()`, but it can be forced by calling this method directly.
 
+***
+
 ### Set
 
 ```ts
