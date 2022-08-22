@@ -1,4 +1,4 @@
-Convenience function to create a `Store`. Multiple options can be provided, see `StoreOptions`.
+Convenience function to create a `Store`. Multiple options can be provided, see [`StoreOptions`](https://github.com/amoreaulemay/fresh-store/wiki/useStore#storeoptions).
 
 ## Implementation
 
@@ -21,13 +21,13 @@ Unless the `override` option is set to `true`, this function will NOT override a
 
 2. `options?: StoreOptions<T>`
 
-> See `StoreOptions`
+> See [`StoreOptions`](https://github.com/amoreaulemay/fresh-store/wiki/useStore#storeoptions)
 
 ## Returns
 
 - `Pointer`
 
-> A memory address to access the store. If a pointer is provided in the `StoreOptions`, it will return the same pointer, if not, it will allocate a pointer and return it.
+> A memory address to access the store. If a pointer is provided in the [`StoreOptions`](https://github.com/amoreaulemay/fresh-store/wiki/useStore#storeoptions), it will return the same pointer, if not, it will allocate a pointer and return it.
 
 ## Example
 
@@ -65,3 +65,30 @@ interface StoreOptions <T> {
 - T
 
 > Any serializable type. Must match `Store` type.
+
+## Properties
+
+| `errorHandling: StoreOptionsErrorHandling` | Optional |
+|---|---|
+
+> See `StoreOptionsErrorHandling`
+
+| `observers: Observer<T>[]` | Optional |
+|---|---|
+
+> Additional observers that need to be attached to the store.
+
+| `onChange: (state: T) => void` | Optional |
+|---|---|
+
+> A "free" observer already configured to execure the callback when the state change.
+
+| `override: boolean` | Optional |
+|---|---|
+
+> If set to `true`, it will override the store at the pointer's address if it exists. <br>*Has no effect if the address is unallocated*
+
+| `pointer: Pointer` | Optional |
+|---|---|
+
+> A key or "pointer" to the store location in `window.stores`.
