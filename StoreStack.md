@@ -55,6 +55,8 @@ Adds a store to the memory stack and assigns it a pointer.
 
 > The `Store` to be added to the stack.
 
+***
+
 ### addStoreAtPointer
 ```ts
 addStoreAtPointer(newItem: AnyStore, pointer: Pointer, options?: {override?: boolean;verbose?: boolean;}): void
