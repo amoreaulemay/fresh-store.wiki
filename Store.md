@@ -31,6 +31,15 @@ class Store<T> implements Subject<T> {
 
 > A deep clone of the internal state, to prevent referenced objects being directly mutated.
 
+## Static Methods
+### newPointer
+
+```ts
+newPointer(): string
+```
+
+Convenience method to create a unique pointer.
+
 ## Methods
 ### Attach
 
