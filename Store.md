@@ -49,13 +49,13 @@ Convenience method to create a unique pointer.
 attach(observer: Observer<T>): void
 ```
 
-Attaches/subscribes a new `Observer` to the store.
+Attaches/subscribes a new [`Observer`](https://github.com/amoreaulemay/fresh-store/wiki/Observer) to the store.
 
 #### Parameters
 
 - `observer: Observer<T>`
 
-    > Observer to be attached to the store
+    > [`Observer`](https://github.com/amoreaulemay/fresh-store/wiki/Observer) to be attached to the store
 
 ***
 
@@ -65,13 +65,13 @@ Attaches/subscribes a new `Observer` to the store.
 detach(observer: Observer<T>): void
 ```
 
-Detaches/unsubscribes an `Observer` from the store.
+Detaches/unsubscribes an [`Observer`](https://github.com/amoreaulemay/fresh-store/wiki/Observer) from the store.
 
 #### Parameters
 
 - `observer: Observer<T>`
 
-    > The `Observer` to detach
+    > The [`Observer`](https://github.com/amoreaulemay/fresh-store/wiki/Observer) to detach
 
 ***
 
