@@ -1,3 +1,7 @@
+```ts
+import { Store } from "https://deno.land/x/fresh_store@v1.0.1/mod.ts";
+```
+
 Convenience function to create a `Store`. Multiple options can be provided, see [`StoreOptions`](https://github.com/amoreaulemay/fresh-store/wiki/useStore#storeoptions).
 
 ## Implementation
@@ -45,6 +49,10 @@ Stores.get<number>(store2Ptr).set((prevState) => prevState + 1); // Ouput: 1
 ```
 
 # StoreOptions
+
+```ts
+import { type StoreOptions } from "https://deno.land/x/fresh_store@v1.0.1/mod.ts";
+```
 
 Multiple options can be passed to `useStore`. This interface is a template for all options that can be provided.
 
