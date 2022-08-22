@@ -8,7 +8,7 @@ interface Observer<T> {
 }
 ```
 
-The `Store` will trigger the method `update` when `Store.set()` or `Store.notify()` are triggered.
+The [`Store`](https://github.com/amoreaulemay/fresh-store/wiki/Store) will trigger the method `update` when [`Store.set()`](https://github.com/amoreaulemay/fresh-store/wiki/Store#set) or [`Store.notify()`](https://github.com/amoreaulemay/fresh-store/wiki/Store#notify) are triggered.
 
 ## Methods
 ### Update
@@ -21,7 +21,7 @@ update(subject: Store<T>): void;
 
 - `subject: Store<T>`
 
-    > The store the observer is attached to.
+    > The [`Store`](https://github.com/amoreaulemay/fresh-store/wiki/Store) the observer is attached to.
 
 ## Example Observer
 ```ts
