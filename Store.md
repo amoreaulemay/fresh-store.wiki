@@ -1,5 +1,3 @@
-# Store
-
 A simple store that implements the Observer Pattern.
 
 ## Implementation
