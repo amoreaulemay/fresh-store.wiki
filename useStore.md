@@ -62,7 +62,7 @@ interface StoreOptions <T> {
 
 ## Type Parameters
 
-- T
+- `T`
 
 > Any serializable type. Must match `Store` type.
 
@@ -92,3 +92,30 @@ interface StoreOptions <T> {
 |---|---|
 
 > A key or "pointer" to the store location in `window.stores`.
+
+# StoreOptionsErrorHandling
+
+```ts
+import { type StoreOptionsErrorHandling } from "https://deno.land/x/fresh_store@v1.0.1/mod.ts";
+```
+
+Defines how `useStore` should handle errors.
+
+### Remarks
+
+- The `verbose` option is independant from `stopOnError`. Therefore, the function can handle errors gracefully but still emit a console output for debugging.
+
+## Implementation
+
+```ts
+interface StoreOptionsErrorHandling {
+    stopOnError?: boolean;
+    verbose?: boolean;
+}
+```
+
+## Properties
+
+| `stopOnError: boolean` | Optional |
+
+> By default, `useStore` will silently ignore errors to allow the program to continue its execution. If `stopOnError` is set to `true`, the function will stop if an error is thrown and will rethrow it.
