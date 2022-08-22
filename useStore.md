@@ -76,28 +76,28 @@ interface StoreOptions <T> {
 
 ## Properties
 
-| `errorHandling: StoreOptionsErrorHandling` | Optional |
-|---|---|
+| `errorHandling` | `StoreOptionsErrorHandling` | Optional |
+|---|---|---|
 
 > See `StoreOptionsErrorHandling`
 
-| `observers: Observer<T>[]` | Optional |
-|---|---|
+| `observers` | `Observer<T>[]` | Optional |
+|---|---|---|
 
 > Additional observers that need to be attached to the store.
 
-| `onChange: (state: T) => void` | Optional |
-|---|---|
+| `onChange` | `(state: T) => void` | Optional |
+|---|---|---|
 
 > A "free" observer already configured to execure the callback when the state change.
 
-| `override: boolean` | Optional |
-|---|---|
+| `override` | `boolean` | Optional |
+|---|---|---|
 
 > If set to `true`, it will override the store at the pointer's address if it exists. <br>*Has no effect if the address is unallocated*
 
-| `pointer: Pointer` | Optional |
-|---|---|
+| `pointer` | `Pointer` | Optional |
+|---|---|---|
 
 > A key or "pointer" to the store location in `window.stores`.
 
@@ -124,12 +124,12 @@ interface StoreOptionsErrorHandling {
 
 ## Properties
 
-| `stopOnError: boolean` | Optional |
-|---|---|
+| `stopOnError` | `boolean` | Optional |
+|---|---|---|
 
 > By default, `useStore` will silently ignore errors to allow the program to continue its execution. If `stopOnError` is set to `true`, the function will stop if an error is thrown and will rethrow it.
 
-| `verbose: boolean` | Optional |
-|---|---|
+| `verbose` | `boolean` | Optional |
+|---|---|---|
 
 > If set to `true`, error messages will be logged in the console. **By default set to false**
