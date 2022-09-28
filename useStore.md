@@ -1,5 +1,5 @@
 ```ts
-import { Store } from "https://deno.land/x/fresh_store@v1.0.1/mod.ts";
+import { useStore } from "https://deno.land/x/fresh_store@v1.0.1/mod.ts";
 ```
 
 Convenience function to create a `Store`. Multiple options can be provided, see [`StoreOptions`](https://github.com/amoreaulemay/fresh-store/wiki/useStore#storeoptions).
